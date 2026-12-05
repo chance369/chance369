@@ -2,16 +2,16 @@
 
 I build AI systems and automations that run real businesses. I have been working inside AI since 2023.
 
-- Computer Science and Business Management degrees from Western Illinois University
 - Completed Anthropic's courses
 - Founder of Metabolic Reboot
 - Principal at Kingdom Clarity Consulting
-- FDN-P (Functional Diagnostic Nutrition Practitioner)
+- BCFMP (Board Certified Functional Medicine Practitioner)
 
 ## What I build
 
 - **n8n automation pipelines** that use Claude and Grok together: Claude writes, Grok reviews and generates images, and a human approves before anything goes live.
-- **A multi-bot "chief of staff" setup** where one coordinating bot runs the daily brief and project bots work inside hard access boundaries.
+- **A multi-bot "chief of staff" setup**: one chief-of-staff bot manages a team of chief bots across multiple projects, coordinating work over several products, services and my family life, with each chief working inside a hard access boundary.
+- **AI-driven assessment tools and protocol builders.**
 
 ## Repos
 
