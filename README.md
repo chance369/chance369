@@ -2,8 +2,9 @@
 
 I build AI systems and automations that run real businesses. I have been working inside AI since 2023.
 
+- Degrees in Computer Science and Business Management
 - Completed Anthropic's courses
-- Founder of Metabolic Reboot
+- Founder of [Metabolic Reboot](https://metabolicreboot.com)
 - Principal at Kingdom Clarity Consulting
 - BCFMP (Board Certified Functional Medicine Practitioner)
 
